@@ -1,11 +1,29 @@
 body{
 	padding: 20px 40px;
-	font-family: Helvetica, Arial, sans-serif;
+	font-family: "Areal", Helvetica, sans-serif;
+	letter-spacing: 0.02em;
+	color: slategray;
 	opacity: 0;
 	animation: fadeinpage 1s ease-in-out forwards;
 }
+h2{
+	font-size: 20px;
+}
 a{
 	display: block;
+	text-decoration: none;
+	color: slategray;
+}
+a:hover{
+	color: gold;
+}
+ul{
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	list-style: none;
+	padding-left: 0em;
+	/*border: 1px solid lightblue;*/
 }
 @keyframes fadeinpage{
     from{
@@ -14,6 +32,13 @@ a{
     to{
         opacity: 1;
     }
+}
+@font-face {
+  font-family: "Areal";
+  src: url("Areal.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 section.mainList{
@@ -27,6 +52,5 @@ section.column{
 	min-width: 0;
 	white-space: nowrap;
 	overflow: hidden;
-
-	border: 1px solid pink;
+	/*border: 1px solid pink;*/
 }
