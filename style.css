@@ -1,0 +1,32 @@
+body{
+	padding: 20px 40px;
+	font-family: Helvetica, Arial, sans-serif;
+	opacity: 0;
+	animation: fadeinpage 1s ease-in-out forwards;
+}
+a{
+	display: block;
+}
+@keyframes fadeinpage{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+section.mainList{
+	display: flex;
+	align-items: flex-start;
+	gap: 0px 40px;
+}
+
+section.column{
+	flex: 0 0 300px;
+	min-width: 0;
+	white-space: nowrap;
+	overflow: hidden;
+
+	border: 1px solid pink;
+}
