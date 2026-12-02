@@ -1,4 +1,3 @@
-
 // reference: https://github.com/severinbunse/Javascript-2026-examples/blob/main/2026-11-05-localstorage/list-of-words/index.html
 
 // One function that sets up a whole column.
