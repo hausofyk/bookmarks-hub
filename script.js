@@ -17,10 +17,26 @@ function setupColumn(id) {
     function addItemToList(item) {
         const li = document.createElement('li');
         const a = document.createElement('a');
+        const deleteButton = document.createElement('button');
+
         a.textContent = item.word;
         a.setAttribute('href', item.link);
         a.setAttribute('target', '_blank');
+
+        deleteButton.textContent = '×';
+        deleteButton.classList.add('delete-button');
+
+        deleteButton.addEventListener('click', function() {
+            const index = items.indexOf(item);
+            if (index !== -1){
+                items.splice(index, 1)
+            }
+            localStorage.setItem(storageKey, JSON.stringify(items));
+            li.remove();
+        });
+
         li.append(a);
+        li.append(deleteButton);
         list.append(li);   // "list" is this column's list
     }
 

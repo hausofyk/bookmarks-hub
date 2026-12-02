@@ -1,6 +1,7 @@
 body{
 	padding: 20px 40px;
 	font-family: "Areal", Helvetica, sans-serif;
+	font-size: 16px;
 	letter-spacing: 0.02em;
 	color: slategray;
 	opacity: 0;
@@ -25,6 +26,11 @@ ul{
 	padding-left: 0em;
 	/*border: 1px solid lightblue;*/
 }
+li{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
 @keyframes fadeinpage{
     from{
         opacity: 0;
@@ -46,11 +52,25 @@ section.mainList{
 	align-items: flex-start;
 	gap: 0px 40px;
 }
-
 section.column{
 	flex: 0 0 300px;
 	min-width: 0;
-	white-space: nowrap;
-	overflow: hidden;
 	/*border: 1px solid pink;*/
+}
+
+.delete-button{
+	background: none;
+	border: none;
+	cursor: pointer;
+	font-size: 14px;
+	margin-left: auto;
+	color: slategray;
+	visibility: hidden;
+	/*border: 1px solid pink;*/
+}
+.delete-button:hover{
+	color: gold;
+}
+li:hover .delete-button{
+	visibility: visible;
 }
