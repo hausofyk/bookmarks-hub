@@ -11,6 +11,9 @@ h2{
 	font-size: 20px;
 }
 input{
+	font-family: "Areal", Helvetica, sans-serif;
+	font-size: 12px;
+	color: slategray;
 	border: none;
 	border-bottom: 1.5px solid slategray;
 }
