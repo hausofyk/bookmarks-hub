@@ -66,3 +66,15 @@ function setupColumn(id) {
 setupColumn('a');
 setupColumn('b');
 setupColumn('c');
+
+// ascii bird hover
+    const birdBox = document.querySelector('.bird-box');
+    const defaultBird = `<span class="default-text" style="white-space: pre-wrap;"> ,_,<br>(.,.)<br>(   )<br>-"-"---</span>`;
+    const hoverBird = `<span class="hover-text" style="white-space: pre-wrap;"> ,_,<br>(-,-)<br>(   )<br>-"-"---</span>`;
+
+    birdBox.addEventListener('mouseenter',()=> {
+        birdBox.innerHTML = hoverBird;
+    });
+    birdBox.addEventListener('mouseleave',()=> {
+        birdBox.innerHTML = defaultBird;
+    });
