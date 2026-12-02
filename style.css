@@ -10,6 +10,26 @@ body{
 h2{
 	font-size: 20px;
 }
+input{
+	border: none;
+	border-bottom: 1.5px solid slategray;
+}
+input:focus{
+	outline: none;
+	border-bottom: 1.5px solid gold;
+}
+.add-button{
+	font-family: "Areal", Helvetica, sans-serif;
+	font-size: 14px;
+	letter-spacing: 0.02em;
+	padding: 10px 10px 10px 0px;
+	background: none;
+	border: none;
+	color: slategray;
+}
+.add-button:hover{
+	color: gold;
+}
 a{
 	display: block;
 	text-decoration: none;
@@ -59,6 +79,7 @@ section.column{
 }
 
 .delete-button{
+	font-family: "Areal", Helvetica, sans-serif;
 	background: none;
 	border: none;
 	cursor: pointer;
