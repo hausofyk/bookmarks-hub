@@ -65,6 +65,8 @@ function setupColumn(id) {
 setupColumn('a');
 setupColumn('b');
 setupColumn('c');
+setupColumn('d');
+setupColumn('e');
 
 // ascii bird hover
     const birdBox = document.querySelector('.bird-box');
